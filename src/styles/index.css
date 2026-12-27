@@ -1,0 +1,36 @@
+@layer theme, base, mui, components, utilities;
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: var(--mui-palette-primary-main);
+  --color-primary-contrast: var(--mui-palette-primary-contrastText);
+
+  --color-secondary: var(--mui-palette-secondary-main);
+  --color-secondary-contrast: var(--mui-palette-secondary-contrastText);
+
+  --color-success: var(--mui-palette-success-main);
+
+  --color-background: var(--mui-palette-background-default);
+  --color-paper: var(--mui-palette-background-paper);
+
+  --color-text-primary: var(--mui-palette-text-primary);
+  --color-text-secondary: var(--mui-palette-text-secondary);
+
+  --font-heading: "Marcellus", serif;
+  --font-sans: "Manrope Variable", sans-serif;
+}
+@layer base {
+  body {
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-heading);
+    font-weight: 400;
+  }
+}
